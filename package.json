@@ -1,0 +1,13 @@
+{
+  "name": "antora-plandalf-extension",
+  "version": "1.0.0",
+  "description": "Place Plandalf Checkouts and Deadline timers in Antora pages",
+  "author": "Mitchell Flindell",
+  "license": "MIT",
+  "repository": "github:plandalf/antora-plandalf-extension",
+  "keywords": ["antora-extension", "antora", "asciidoc", "checkout"],
+  "main": "index.js",
+  "engines": { "node": ">=22" },
+  "files": ["index.js", "CHANGELOG.md", "logo.png"],
+  "scripts": { "test": "node --test test.js" }
+}
